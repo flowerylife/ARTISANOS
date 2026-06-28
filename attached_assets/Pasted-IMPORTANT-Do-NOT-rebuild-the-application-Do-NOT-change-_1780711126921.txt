@@ -1,0 +1,192 @@
+IMPORTANT:
+
+Do NOT rebuild the application.
+
+Do NOT change the existing navigation structure, pages, editable functionality, AI tools, dashboard architecture, inventory system, order management, customer management, or local storage persistence.
+
+The current application already feels like a real product.
+
+My goal is refinement and elevation, not redesign.
+
+Keep all existing functionality and improve the visual quality, branding, hierarchy, realism, and overall product experience.
+
+VISUAL DIRECTION
+
+Transform the current cream/champagne theme into a premium dreamy purple aesthetic.
+
+Inspiration:
+
+- Arc Browser
+- Linear
+- Framer
+- Raycast
+- Notion Calendar
+
+Theme:
+
+- Deep purple
+- Midnight backgrounds
+- Soft lavender accents
+- Frosted glass surfaces
+- Subtle glow effects
+- Elegant gradients
+- Beautiful shadows
+- Premium typography
+- Rounded corners
+- Layered cards
+
+Cute should mean:
+
+- Warm
+- Friendly
+- Delightful
+- Elegant
+- Thoughtful
+
+Cute should NOT mean:
+
+- Cartoonish
+- Childish
+- Kawaii
+- Excessive emojis
+- Playful illustrations
+- Stickers
+
+Think:
+
+"Luxury digital product with personality."
+
+Not:
+
+"Children's app."
+
+LAYOUT IMPROVEMENTS
+
+Do NOT redesign the layout.
+
+Improve:
+
+- spacing
+- typography hierarchy
+- visual hierarchy
+- card organization
+- information density
+- dashboard readability
+
+The application should feel polished, balanced, intentional, and professionally designed.
+
+Create stronger visual focus so users instantly understand what matters most.
+
+BRANDING
+
+The application should immediately communicate:
+
+"Know exactly what to charge, what to restock, and what to promote."
+
+Do not use generic startup language.
+
+Improve:
+
+- page headings
+- section titles
+- empty states
+- dashboard messaging
+- AI insight wording
+
+Make the product feel specifically designed for handmade business owners.
+
+AI INSIGHTS
+
+Upgrade the AI insights so they feel genuinely useful.
+
+Examples:
+
+Pricing Opportunity
+This product may be underpriced compared to similar handmade products.
+
+Inventory Forecast
+This product may run out within the next 5 days based on recent sales.
+
+Seasonal Opportunity
+Demand for this product category typically increases next month.
+
+Content Opportunity
+This product has not been promoted recently.
+
+Make insights actionable and valuable.
+
+DEMO DATA
+
+Replace the current mixed and unrelated products with a single realistic handmade business.
+
+Use a premium handmade candle and home fragrance brand as the sample business.
+
+Example products:
+
+- Velvet & Amber Candle
+- Lavender Moon Candle
+- Midnight Orchid Candle
+- Golden Fig Reed Diffuser
+- Sakura Bloom Room Spray
+
+Example inventory:
+
+- Soy Wax
+- Fragrance Oils
+- Glass Jars
+- Packaging Boxes
+- Cotton Wicks
+
+Example orders:
+
+- Realistic customer names
+- Realistic order history
+- Realistic revenue
+
+All sample data should feel coherent and believable.
+
+IMPORTANT:
+
+All sample data must remain fully editable.
+
+Users must be able to:
+
+- Create products
+- Edit products
+- Delete products
+- Create orders
+- Edit inventory
+- Modify customers
+
+The sample business exists only to make the application feel realistic.
+
+FUNCTIONALITY
+
+Preserve and improve:
+
+- Editable products
+- Editable inventory
+- Editable orders
+- Customer management
+- Dashboard metrics
+- AI content tools
+- AI caption generation
+- Local storage persistence
+
+Do NOT replace functionality with mockups.
+
+GOAL
+
+The final result should feel like a beautiful handcrafted digital workspace for handmade business owners.
+
+Not a SaaS dashboard.
+
+Not a startup template.
+
+Not a marketing website.
+
+A real product people would genuinely enjoy using every day.
+
+The reaction should be:
+
+"Wow. This feels thoughtful, premium, memorable, and actually useful."
